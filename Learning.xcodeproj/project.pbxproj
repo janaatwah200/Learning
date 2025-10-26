@@ -29,6 +29,25 @@
 		3C2F829D2EA2FF5B00E80153 /* LearningUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LearningUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		3CF485762EAA4E2A0011673A /* Exceptions for "LearningUITests" folder in "LearningTests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				LearningUITests.swift,
+				LearningUITestsLaunchTests.swift,
+			);
+			target = 3C2F82922EA2FF5B00E80153 /* LearningTests */;
+		};
+		3CF485772EAA4E2A0011673A /* Exceptions for "LearningUITests" folder in "LearningUITests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				LearningUITests.swift,
+				LearningUITestsLaunchTests.swift,
+			);
+			target = 3C2F829C2EA2FF5B00E80153 /* LearningUITests */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		3C2F82882EA2FF5A00E80153 /* Learning */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
@@ -40,8 +59,12 @@
 			path = LearningTests;
 			sourceTree = "<group>";
 		};
-		3C2F82A02EA2FF5B00E80153 /* LearningUITests */ = {
+		3CF485732EAA4E2A0011673A /* LearningUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				3CF485762EAA4E2A0011673A /* Exceptions for "LearningUITests" folder in "LearningTests" target */,
+				3CF485772EAA4E2A0011673A /* Exceptions for "LearningUITests" folder in "LearningUITests" target */,
+			);
 			path = LearningUITests;
 			sourceTree = "<group>";
 		};
@@ -77,7 +100,7 @@
 			children = (
 				3C2F82882EA2FF5A00E80153 /* Learning */,
 				3C2F82962EA2FF5B00E80153 /* LearningTests */,
-				3C2F82A02EA2FF5B00E80153 /* LearningUITests */,
+				3CF485732EAA4E2A0011673A /* LearningUITests */,
 				3C2F82872EA2FF5A00E80153 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -132,6 +155,7 @@
 			);
 			fileSystemSynchronizedGroups = (
 				3C2F82962EA2FF5B00E80153 /* LearningTests */,
+				3CF485732EAA4E2A0011673A /* LearningUITests */,
 			);
 			name = LearningTests;
 			packageProductDependencies = (
@@ -152,9 +176,6 @@
 			);
 			dependencies = (
 				3C2F829F2EA2FF5B00E80153 /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				3C2F82A02EA2FF5B00E80153 /* LearningUITests */,
 			);
 			name = LearningUITests;
 			packageProductDependencies = (
